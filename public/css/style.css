@@ -1,0 +1,107 @@
+body{
+    font-family: "Mountains of Christmas",serif;
+    font-size: 20px;
+    line-height: 1.5;
+    background-color:#add8e6;
+    overflow-x: hidden; /* remove horizontal scrol*/
+}
+
+.navbarr .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:#1B5E20;
+    border-radius: 5px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo p {
+    font-weight: 700;
+    font-size: 50px;
+    margin: 0;
+}
+
+.q1{
+    margin-top: 30px;
+    
+}
+
+.form{
+    display: flex;
+    justify-content: center;
+    
+}
+.card{
+    background-color:red;
+    padding-top: 20px;
+    padding-bottom: 10px;
+}
+
+.card p, .card h2{
+    text-align: center;
+}
+
+.card h2{
+    padding-bottom: 10px;
+}
+
+#code, .btn {
+    box-sizing: border-box;
+    height: 40px;
+    padding: 0 15px;
+    font-size: 16px;   
+    border-radius: 10px; 
+    vertical-align: middle;
+    margin-right: 20px;
+}
+
+#code{
+    border-radius: 10px;
+    margin-left: 10px;
+    box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
+    outline: none;
+    background-color: snow;
+    color: black;
+    font-weight: 600;
+}
+.audiocontainer{
+
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    margin-top: 10px;
+}
+
+#code {
+    margin-left: 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    border: 1px solid red;
+    outline: none;
+    width: 200px;
+    border-radius: 40px;
+}
+
+.btn {
+    background-color: #1B5E20;
+    border: 1px solid red;
+    color: white;
+    cursor: pointer;
+    width: 75px;
+    border-radius: 40px;
+}
+
+/* 1px line */
+/*
+.navbar .container {
+    border-bottom: 1px solid #93f117;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(235, 0, 0);
+    padding-bottom: 20px;
+}
+    */
