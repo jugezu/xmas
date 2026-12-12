@@ -3,15 +3,26 @@ body{
     font-size: 20px;
     line-height: 1.5;
     background-color:#add8e6;
-    overflow-x: hidden; /* remove horizontal scrol*/
+    overflow-x: hidden;
+    padding-top: 150px;
 }
 
-.navbarr .container {
+
+.navbarr .xmas-container {
     display: flex;
     justify-content: center;
     align-items: center;
     background-color:#1B5E20;
-    border-radius: 5px;
+    padding-bottom: 10px;
+    box-shadow: 5px 5px 5px;
+}
+
+.navbarr {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1050;
 }
 
 .logo {
@@ -28,29 +39,67 @@ body{
 
 .q1{
     margin-top: 30px;
-    
 }
 
-.form{
+.footer-grid {
+    
+    padding: 0 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.toast-container {
+    position: fixed;
+    top: 110px;
+    width: 100%;
+    max-width: 300px;
+    min-height: 60px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    font-weight: 800;
+    z-index: 1100;
+}
+
+.xmas-form{
     display: flex;
     justify-content: center;
     
 }
-.card{
+.xmas-card{
     background-color:red;
     padding-top: 20px;
-    padding-bottom: 10px;
+    padding-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px;
+
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    box-sizing: border-box;
+    margin-bottom: 50px;
+    
 }
 
-.card p, .card h2{
+#xmasCard2 {
+    display: none;
+}
+
+
+.xmas-card p, .xmas-card h2{
     text-align: center;
+    color: snow;
 }
 
-.card h2{
+.xmas-card h2{
     padding-bottom: 10px;
 }
 
-#code, .btn {
+
+.xmas-input, .btn {
     box-sizing: border-box;
     height: 40px;
     padding: 0 15px;
@@ -60,48 +109,288 @@ body{
     margin-right: 20px;
 }
 
-#code{
+.xmas-input{
     border-radius: 10px;
     margin-left: 10px;
     box-shadow: 1px 2px 4px rgba(0, 0, 0, 0.2);
     outline: none;
-    background-color: snow;
+    background-color: snow !important;
     color: black;
     font-weight: 600;
 }
-.audiocontainer{
-
+.xmas-content {
     display: flex;
-    justify-content: center;
-    margin-bottom: 50px;
-    margin-top: 10px;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
 }
 
-#code {
+.audio1 {
+    width: 300px;
+    padding-bottom: 10px;
+    color: #000;
+   
+}
+.xmas-form {
+    gap: 10px;
+    width: 200px;
+    margin: 0;
+    
+}
+
+.xmas-input {
     margin-left: 10px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
-    border: 1px solid red;
+    
     outline: none;
     width: 200px;
     border-radius: 40px;
+    border: 1px solid snow !important;
+    margin: 0;
+    box-sizing: border-box;
+    caret-color:#1B5E20;
 }
 
 .btn {
     background-color: #1B5E20;
-    border: 1px solid red;
+    border: 1px solid #1B5E20;
     color: white;
     cursor: pointer;
-    width: 75px;
     border-radius: 40px;
+    width: 90px;
+    margin: 0;
+}
+.btn:hover {
+    background-color: #0e5413;
+    
 }
 
-/* 1px line */
-/*
-.navbar .container {
-    border-bottom: 1px solid #93f117;
-    border-bottom-width: 1px;
-    border-bottom-style: solid;
-    border-bottom-color: rgb(235, 0, 0);
-    padding-bottom: 20px;
+.xmas-input:-webkit-autofill,
+.xmas-input:-webkit-autofill:hover,
+.xmas-input:-webkit-autofill:focus {
+    -webkit-text-fill-color: black;
+    -webkit-box-shadow: 0 0 0 1000px snow inset;
+    
 }
-    */
+
+
+/* correct answer given */
+.xmas-card.correct {
+    background-color: #1B5E20;
+}
+
+/* lock input */
+.xmas-input:disabled {
+    background-color: #d3d3d3 !important;
+    color: #555;
+    cursor: not-allowed;
+}
+
+/* lock button */
+.btn:disabled {
+    background-color: #777;
+    border-color: #777;
+    cursor: not-allowed;
+    opacity: 0.7;
+}
+
+/* xmas header*/
+
+.xmas-header {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.xmas-header h2 {
+    margin: 0;
+    padding-bottom: 10px;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+}
+
+.xmas-header h2 u {
+    padding-top: 10px;
+    
+}
+
+
+.xmas-header input[type="color"] {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+#exampleColorInputLg {
+    width: 45px;
+    height: 45px;
+    padding: 0 !important;
+    border: 4px solid;
+    border-radius: 50% !important;
+    background: transparent !important;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+
+.form-range {
+    width: 100%;
+    display: block;
+}
+
+.form-label {
+    margin-bottom: -15px;
+}
+
+.range-container {
+    width: 75%;
+    margin-top: 20px;
+    
+}
+
+.con{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 300px;
+    max-width: 80%;
+    box-sizing: border-box;
+    background-color: rgb(255, 115, 115);
+    padding: 10px 10px;
+    border-radius: 10px;
+
+}
+
+.con2{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    width: 500px;
+    max-width: 90%;
+    box-sizing: border-box;
+
+    background-color: rgb(255, 115, 115);
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+
+}
+
+
+.con.correct {
+    background-color: #25882c;
+}
+
+#col-task{
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+
+
+/* slider */
+.form-range::-webkit-slider-thumb {
+    background-color: #1B5E20;
+}
+
+.form-range::-moz-range-thumb {
+    background-color: #1B5E20;
+}
+
+
+.form-range::-webkit-slider-runnable-track {
+    background-color: #c8e6c9;
+}
+
+.form-range::-moz-range-track {
+    background-color: #c8e6c9;
+}
+
+/* Chrome, Edge,Safari */
+.form-range::-webkit-slider-thumb:active {
+    background-color: #27802d;
+}
+
+.form-range::-webkit-slider-thumb:focus {
+    background-color: #27802d;
+    box-shadow: 0 0 0 0.25rem rgba(27, 94, 32, 0.25);
+}
+
+/* Firefox */
+.form-range::-moz-range-thumb:active {
+    background-color: #27802d;
+}
+
+.form-range::-moz-range-thumb:focus {
+    background-color: #27802d;
+}
+
+
+#xmasCard3 {
+    display: none;
+}
+
+/* Kolmannen kortin lomake */
+.number-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+
+
+.number-input-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.number-input {
+    width: 130px;
+    height: 40px;
+    padding: 5px 35px 5px 10px;
+
+    border: 1px solid snow;
+    border-radius: 20px;
+    background-color: snow;
+    color: black;
+    
+    font-size: 18px;
+    text-align: center;
+}
+
+.unit {
+    position: absolute;
+    right: 12px;
+    color: #555;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+/* Oikea vastaus */
+.con2.correct {
+    background-color: #25882c;
+}
+
+/* Mobiilinäkymä */
+@media (max-width: 500px) {
+    .con2 {
+        width: 90%;
+    }
+
+    .number-input {
+        width: 120px;
+    }
+}
